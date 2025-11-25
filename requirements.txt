@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+plotly
+scikit-learn
+nltk
+Sastrawi
+
+# versi aman untuk NLP
+torch==2.2.2
+transformers==4.35.2
+sentence-transformers==2.2.2
